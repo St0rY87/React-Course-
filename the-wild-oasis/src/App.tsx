@@ -1,12 +1,9 @@
 import styled from "styled-components";
 import { GlobalStyles } from "./styles/GlobalStyles";
 import { Input } from "./ui/Input";
+import { Heading } from "./ui/Heading";
 
-const H1 = styled.h1`
-  font-size: 30px;
-  font-weight: 600;
-  background-color: var(--color-brand-200);
-`;
+
 
 
 const StyledApp = styled.div`
@@ -19,7 +16,13 @@ function App() {
     <>
       <GlobalStyles />
       <StyledApp>
-        <H1>The Wild Oasis</H1>
+        <Heading as='h1'>The Wild Oasis</Heading>
+        <Input type="number" placeholder="hello" />
+
+        <Heading as='h2'>Check in and out</Heading>
+        <Input type="number" placeholder="hello" />
+
+        <Heading as='h3'>Form</Heading>
         <Input type="number" placeholder="hello" />
       </StyledApp>
     </>
