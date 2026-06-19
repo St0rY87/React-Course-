@@ -1,5 +1,10 @@
 import styled, { css } from "styled-components";
 
+type ButtonProps = {
+  size?: 'small' | 'medium' | 'large',
+  variation?: 'primary' | 'secondary' | 'danger',
+}
+
 export const sizes = {
   small: css`
     font-size: 1.2rem;
@@ -47,3 +52,11 @@ const variations = {
     }
   `,
 };
+export const Button = styled.button<ButtonProps>`
+  border: none;
+  border-radius: var(--border-radius-sm);
+  box-shadow: var(--shadow-sm);
+
+  ${(props) => sizes[props.size ?? 'medium']}
+  ${(props) => variations[props.variation ?? 'primary']}
+`
