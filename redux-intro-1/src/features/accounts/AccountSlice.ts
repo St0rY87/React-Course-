@@ -60,7 +60,7 @@ const initialState = {
 export const { payLoan,requestLoan,withdraw} = accountSlice.actions
 
 export const deposit = (amount: number, currency: string) => {
-  if (currency == "USD") return {type: "account/deposit", payload: amount};
+  if (currency === "USD") return {type: "account/deposit", payload: amount};
   
   return async (dispatch: any, getState: {}) => {
     dispatch({ type: "account/convertingCurrency" });
